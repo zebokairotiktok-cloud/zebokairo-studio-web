@@ -11,3 +11,10 @@ Sitio institucional estático, independiente del código privado de producción.
 - `support.html`: contacto general sin correo personal publicado.
 
 La web no habilita OAuth ni sustituye controles técnicos, verificación de propiedad, contacto privado operativo o revisión de plataformas. Las conexiones en desarrollo deben permanecer desactivadas hasta validar estos requisitos.
+
+## Documentación pública
+- `studio.html`: producto y disponibilidad real.
+- `channels.html`: canales y enlaces sociales.
+- `guide.html`: flujo, permisos y FAQ.
+
+La integración TikTok se encuentra en pruebas de Sandbox. La ampliación del sitio no acredita elegibilidad de Production ni cambia el alcance actual de la aplicación. No retirar el archivo de verificación TikTok.
